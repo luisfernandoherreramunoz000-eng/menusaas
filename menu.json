@@ -9,6 +9,11 @@
   "y": "#f9b400",
   "b": "#fffaf0",
   "logo": "img/logo.jpg",
+  "ofertas": {
+   "banner": true,
+   "tab": true,
+   "title": "🔥 Ofertas de hoy"
+  },
   "promo": {
    "on": false,
    "auto": true,
@@ -49,14 +54,9 @@
      "c": 20,
      "w": false
     }
-   ],
-   "rest": ""
+   ]
   },
-  "ofertas": {
-   "banner": true,
-   "tab": true,
-   "title": "🔥 Ofertas de hoy"
-  },
+  "info": "",
   "wa": "573108983783",
   "dom": true,
   "rec": true,
@@ -65,12 +65,53 @@
    "Efectivo",
    "Transferencia"
   ],
-  "note": "El valor del domicilio se confirma por WhatsApp.",
-  "info": ""
+  "note": "El valor del domicilio se confirma por WhatsApp."
  },
  "rests": [
   {
    "id": "r1",
+   "promo": {
+    "on": false,
+    "auto": true,
+    "game": "ambos",
+    "title": "¡Juega y gana!",
+    "text": "Prueba tu suerte antes de pedir.",
+    "plays": "daily",
+    "valid": 1,
+    "rid": 1,
+    "prizes": [
+     {
+      "n": "Gaseosa gratis",
+      "c": 5,
+      "w": true
+     },
+     {
+      "n": "Sigue participando",
+      "c": 30,
+      "w": false
+     },
+     {
+      "n": "10% de descuento",
+      "c": 10,
+      "w": true
+     },
+     {
+      "n": "Sigue participando",
+      "c": 30,
+      "w": false
+     },
+     {
+      "n": "Papas gratis",
+      "c": 5,
+      "w": true
+     },
+     {
+      "n": "¡Casi! Vuelve mañana",
+      "c": 20,
+      "w": false
+     }
+    ]
+   },
    "name": "Pollo Crush",
    "logo": "img/logo.jpg",
    "wa": "573108983783",
@@ -91,8 +132,8 @@
        "n": "Combo individual ala",
        "d": "175 g de papa a la francesa + 1 ala de pollo broaster completa + miel + tomate",
        "p": 8000,
-       "img": "img/combo-individual-ala.jpg",
        "old": 0,
+       "img": "img/combo-individual-ala.jpg",
        "soldout": false,
        "hide": false
       },
@@ -100,8 +141,8 @@
        "n": "Combo individual muslo",
        "d": "175 g de papa a la francesa + 1 muslo de pollo broaster + miel + tomate",
        "p": 8000,
+       "old": 10000,
        "img": "img/combo-individual-muslo.jpg",
-       "old": 0,
        "soldout": false,
        "hide": false
       },
@@ -109,8 +150,8 @@
        "n": "Combo individual contramuslo",
        "d": "175 g de papa a la francesa + 1 contramuslo de pollo broaster + miel + tomate",
        "p": 9900,
-       "img": "img/combo-individual-contramuslo.jpg",
        "old": 0,
+       "img": "img/combo-individual-contramuslo.jpg",
        "soldout": false,
        "hide": false
       },
@@ -118,8 +159,8 @@
        "n": "Combo individual pechuga",
        "d": "175 g de papa a la francesa + 1 pechuga abierta de pollo broaster + miel + tomate",
        "p": 10900,
-       "img": "img/combo-individual-pechuga.jpg",
        "old": 0,
+       "img": "img/combo-individual-pechuga.jpg",
        "soldout": false,
        "hide": false
       },
@@ -127,8 +168,8 @@
        "n": "Combo pareja alas",
        "d": "275 g de papa a la francesa + 2 alas de pollo broaster + miel + tomate",
        "p": 13500,
-       "img": "img/combo-pareja-alas.jpg",
        "old": 0,
+       "img": "img/combo-pareja-alas.jpg",
        "soldout": false,
        "hide": false
       },
@@ -136,8 +177,8 @@
        "n": "Combo pareja muslos",
        "d": "275 g de papa a la francesa + 2 muslos de pollo broaster + miel + tomate",
        "p": 13500,
-       "img": "img/combo-pareja-muslos.jpg",
        "old": 0,
+       "img": "img/combo-pareja-muslos.jpg",
        "soldout": false,
        "hide": false
       },
@@ -145,8 +186,8 @@
        "n": "Combo pareja muslo y ala",
        "d": "275 g de papa a la francesa + 1 muslo + 1 ala completa de pollo broaster + miel + tomate",
        "p": 13500,
-       "img": "img/combo-pareja-muslo-y-ala.jpg",
        "old": 0,
+       "img": "img/combo-pareja-muslo-y-ala.jpg",
        "soldout": false,
        "hide": false
       },
@@ -154,8 +195,8 @@
        "n": "Cuarto muslo y contramuslo",
        "d": "275 g de papa a la francesa + 1 muslo y contramuslo de pollo broaster + miel + tomate",
        "p": 14900,
-       "img": "img/cuarto-muslo-y-contramuslo.jpg",
        "old": 0,
+       "img": "img/cuarto-muslo-y-contramuslo.jpg",
        "soldout": false,
        "hide": false
       },
@@ -163,8 +204,8 @@
        "n": "Cuarto pechuga y ala",
        "d": "275 g de papa a la francesa + 1 ala + 1 pechuga abierta de pollo broaster + miel + tomate",
        "p": 15500,
-       "img": "img/cuarto-pechuga-y-ala.jpg",
        "old": 0,
+       "img": "img/cuarto-pechuga-y-ala.jpg",
        "soldout": false,
        "hide": false
       },
@@ -172,8 +213,8 @@
        "n": "Medio pollo",
        "d": "350 g de papa a la francesa + 1 ala + 1 pechuga + 1 muslo + 1 contramuslo de pollo broaster + gaseosa 1 L + miel + tomate",
        "p": 32900,
-       "img": "img/medio-pollo.jpg",
        "old": 0,
+       "img": "img/medio-pollo.jpg",
        "soldout": false,
        "hide": false
       },
@@ -181,8 +222,8 @@
        "n": "1 pollo entero",
        "d": "700 g de papa a la francesa + 2 alas + 2 pechugas + 2 muslos + 2 contramuslos de pollo broaster + miel + tomate",
        "p": 56900,
-       "img": "img/1-pollo-entero.jpg",
        "old": 0,
+       "img": "img/1-pollo-entero.jpg",
        "soldout": false,
        "hide": false
       }
@@ -195,8 +236,8 @@
        "n": "Salchicrush",
        "d": "250 g de papas a la francesa + salchicha + queso costeño rallado + papa ripio + salsas tomate, piña, rosada, BBQ, crema leña + mini crush",
        "p": 14500,
-       "img": "img/salchicrush.jpg",
        "old": 0,
+       "img": "img/salchicrush.jpg",
        "soldout": false,
        "hide": false
       },
@@ -204,8 +245,8 @@
        "n": "Mini Crush",
        "d": "175 g de papa a la francesa + trocitos de pechuga broaster completa + miel + tomate",
        "p": 12800,
-       "img": "img/mini-crush.jpg",
        "old": 0,
+       "img": "img/mini-crush.jpg",
        "soldout": false,
        "hide": false
       }
@@ -218,8 +259,82 @@
        "n": "Porción de papas a la francesa",
        "d": "200 g de papas a la francesa",
        "p": 4000,
-       "img": "img/porcion-de-papas-a-la-francesa.jpg",
        "old": 0,
+       "img": "img/porcion-de-papas-a-la-francesa.jpg",
+       "soldout": false,
+       "hide": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "rmwzuxf2p",
+   "promo": {
+    "on": true,
+    "auto": true,
+    "game": "ambos",
+    "title": "¡Juega y gana!",
+    "text": "Prueba tu suerte antes de pedir.",
+    "plays": "daily",
+    "valid": 1,
+    "rid": 1,
+    "rest": "",
+    "prizes": [
+     {
+      "n": "Gaseosa gratis",
+      "c": 5,
+      "w": true
+     },
+     {
+      "n": "Sigue participando",
+      "c": 30,
+      "w": false
+     },
+     {
+      "n": "10% de descuento",
+      "c": 10,
+      "w": true
+     },
+     {
+      "n": "Sigue participando",
+      "c": 30,
+      "w": false
+     },
+     {
+      "n": "Papas gratis",
+      "c": 5,
+      "w": true
+     },
+     {
+      "n": "¡Casi! Vuelve mañana",
+      "c": 20,
+      "w": false
+     }
+    ]
+   },
+   "name": "Mi Restaurante",
+   "logo": "",
+   "wa": "573126092759",
+   "info": "",
+   "dom": true,
+   "rec": true,
+   "mesa": true,
+   "pay": [
+    "Efectivo",
+    "Transferencia"
+   ],
+   "note": "El valor del domicilio se confirma por WhatsApp.",
+   "cats": [
+    {
+     "cat": "Platos principales",
+     "items": [
+      {
+       "n": "Plato de ejemplo",
+       "d": "Describe aquí tu plato",
+       "p": 15000,
+       "old": 0,
+       "img": "",
        "soldout": false,
        "hide": false
       }
@@ -236,8 +351,8 @@
      "n": "Combo individual ala",
      "d": "175 g de papa a la francesa + 1 ala de pollo broaster completa + miel + tomate",
      "p": 8000,
-     "img": "img/combo-individual-ala.jpg",
      "old": 0,
+     "img": "img/combo-individual-ala.jpg",
      "soldout": false,
      "hide": false
     },
@@ -245,8 +360,8 @@
      "n": "Combo individual muslo",
      "d": "175 g de papa a la francesa + 1 muslo de pollo broaster + miel + tomate",
      "p": 8000,
+     "old": 10000,
      "img": "img/combo-individual-muslo.jpg",
-     "old": 0,
      "soldout": false,
      "hide": false
     },
@@ -254,8 +369,8 @@
      "n": "Combo individual contramuslo",
      "d": "175 g de papa a la francesa + 1 contramuslo de pollo broaster + miel + tomate",
      "p": 9900,
-     "img": "img/combo-individual-contramuslo.jpg",
      "old": 0,
+     "img": "img/combo-individual-contramuslo.jpg",
      "soldout": false,
      "hide": false
     },
@@ -263,8 +378,8 @@
      "n": "Combo individual pechuga",
      "d": "175 g de papa a la francesa + 1 pechuga abierta de pollo broaster + miel + tomate",
      "p": 10900,
-     "img": "img/combo-individual-pechuga.jpg",
      "old": 0,
+     "img": "img/combo-individual-pechuga.jpg",
      "soldout": false,
      "hide": false
     },
@@ -272,8 +387,8 @@
      "n": "Combo pareja alas",
      "d": "275 g de papa a la francesa + 2 alas de pollo broaster + miel + tomate",
      "p": 13500,
-     "img": "img/combo-pareja-alas.jpg",
      "old": 0,
+     "img": "img/combo-pareja-alas.jpg",
      "soldout": false,
      "hide": false
     },
@@ -281,8 +396,8 @@
      "n": "Combo pareja muslos",
      "d": "275 g de papa a la francesa + 2 muslos de pollo broaster + miel + tomate",
      "p": 13500,
-     "img": "img/combo-pareja-muslos.jpg",
      "old": 0,
+     "img": "img/combo-pareja-muslos.jpg",
      "soldout": false,
      "hide": false
     },
@@ -290,8 +405,8 @@
      "n": "Combo pareja muslo y ala",
      "d": "275 g de papa a la francesa + 1 muslo + 1 ala completa de pollo broaster + miel + tomate",
      "p": 13500,
-     "img": "img/combo-pareja-muslo-y-ala.jpg",
      "old": 0,
+     "img": "img/combo-pareja-muslo-y-ala.jpg",
      "soldout": false,
      "hide": false
     },
@@ -299,8 +414,8 @@
      "n": "Cuarto muslo y contramuslo",
      "d": "275 g de papa a la francesa + 1 muslo y contramuslo de pollo broaster + miel + tomate",
      "p": 14900,
-     "img": "img/cuarto-muslo-y-contramuslo.jpg",
      "old": 0,
+     "img": "img/cuarto-muslo-y-contramuslo.jpg",
      "soldout": false,
      "hide": false
     },
@@ -308,8 +423,8 @@
      "n": "Cuarto pechuga y ala",
      "d": "275 g de papa a la francesa + 1 ala + 1 pechuga abierta de pollo broaster + miel + tomate",
      "p": 15500,
-     "img": "img/cuarto-pechuga-y-ala.jpg",
      "old": 0,
+     "img": "img/cuarto-pechuga-y-ala.jpg",
      "soldout": false,
      "hide": false
     },
@@ -317,8 +432,8 @@
      "n": "Medio pollo",
      "d": "350 g de papa a la francesa + 1 ala + 1 pechuga + 1 muslo + 1 contramuslo de pollo broaster + gaseosa 1 L + miel + tomate",
      "p": 32900,
-     "img": "img/medio-pollo.jpg",
      "old": 0,
+     "img": "img/medio-pollo.jpg",
      "soldout": false,
      "hide": false
     },
@@ -326,8 +441,8 @@
      "n": "1 pollo entero",
      "d": "700 g de papa a la francesa + 2 alas + 2 pechugas + 2 muslos + 2 contramuslos de pollo broaster + miel + tomate",
      "p": 56900,
-     "img": "img/1-pollo-entero.jpg",
      "old": 0,
+     "img": "img/1-pollo-entero.jpg",
      "soldout": false,
      "hide": false
     }
@@ -340,8 +455,8 @@
      "n": "Salchicrush",
      "d": "250 g de papas a la francesa + salchicha + queso costeño rallado + papa ripio + salsas tomate, piña, rosada, BBQ, crema leña + mini crush",
      "p": 14500,
-     "img": "img/salchicrush.jpg",
      "old": 0,
+     "img": "img/salchicrush.jpg",
      "soldout": false,
      "hide": false
     },
@@ -349,8 +464,8 @@
      "n": "Mini Crush",
      "d": "175 g de papa a la francesa + trocitos de pechuga broaster completa + miel + tomate",
      "p": 12800,
-     "img": "img/mini-crush.jpg",
      "old": 0,
+     "img": "img/mini-crush.jpg",
      "soldout": false,
      "hide": false
     }
@@ -363,8 +478,8 @@
      "n": "Porción de papas a la francesa",
      "d": "200 g de papas a la francesa",
      "p": 4000,
-     "img": "img/porcion-de-papas-a-la-francesa.jpg",
      "old": 0,
+     "img": "img/porcion-de-papas-a-la-francesa.jpg",
      "soldout": false,
      "hide": false
     }
