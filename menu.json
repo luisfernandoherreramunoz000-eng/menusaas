@@ -49,7 +49,8 @@
      "c": 20,
      "w": false
     }
-   ]
+   ],
+   "rest": ""
   },
   "ofertas": {
    "banner": true,
@@ -223,50 +224,135 @@
        "hide": false
       }
      ]
+    },
+    {
+     "cat": "Bebidas",
+     "items": [
+      {
+       "n": "Postobón 1 litro",
+       "d": "Elige tu sabor",
+       "p": 5000,
+       "old": 0,
+       "img": "",
+       "soldout": false,
+       "hide": false,
+       "options": [
+        {
+         "id": "sabor",
+         "name": "Sabor",
+         "type": "single",
+         "required": true,
+         "min": 1,
+         "max": 1,
+         "choices": [
+          {
+           "n": "Manzana",
+           "extra": 0,
+           "soldout": false
+          },
+          {
+           "n": "Uva",
+           "extra": 0,
+           "soldout": false
+          },
+          {
+           "n": "Naranja",
+           "extra": 0,
+           "soldout": false
+          },
+          {
+           "n": "Piña",
+           "extra": 0,
+           "soldout": false
+          },
+          {
+           "n": "Colombiana",
+           "extra": 0,
+           "soldout": false
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "n": "Coca-Cola 1,5 litros",
+       "d": "",
+       "p": 7000,
+       "old": 0,
+       "img": "",
+       "soldout": false,
+       "hide": false,
+       "options": [
+        {
+         "id": "tipo",
+         "name": "Tipo",
+         "type": "single",
+         "required": true,
+         "min": 1,
+         "max": 1,
+         "choices": [
+          {
+           "n": "Original",
+           "extra": 0,
+           "soldout": false
+          },
+          {
+           "n": "Zero",
+           "extra": 0,
+           "soldout": false
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "n": "Jugo Hit 500 ml",
+       "d": "",
+       "p": 3500,
+       "old": 0,
+       "img": "",
+       "soldout": false,
+       "hide": false,
+       "options": [
+        {
+         "id": "sabor",
+         "name": "Sabor",
+         "type": "single",
+         "required": true,
+         "min": 1,
+         "max": 1,
+         "choices": [
+          {
+           "n": "Mango",
+           "extra": 0,
+           "soldout": false
+          },
+          {
+           "n": "Mora",
+           "extra": 0,
+           "soldout": false
+          },
+          {
+           "n": "Lulo",
+           "extra": 0,
+           "soldout": false
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "n": "Agua 600 ml",
+       "d": "",
+       "p": 2000,
+       "old": 0,
+       "img": "",
+       "soldout": false,
+       "hide": false
+      }
+     ]
     }
-   ],
-   "promo": {
-    "on": false,
-    "auto": true,
-    "game": "ambos",
-    "title": "¡Juega y gana!",
-    "text": "Prueba tu suerte antes de pedir.",
-    "plays": "daily",
-    "valid": 1,
-    "rid": 1,
-    "prizes": [
-     {
-      "n": "Gaseosa gratis",
-      "c": 5,
-      "w": true
-     },
-     {
-      "n": "Sigue participando",
-      "c": 30,
-      "w": false
-     },
-     {
-      "n": "10% de descuento",
-      "c": 10,
-      "w": true
-     },
-     {
-      "n": "Sigue participando",
-      "c": 30,
-      "w": false
-     },
-     {
-      "n": "Papas gratis",
-      "c": 5,
-      "w": true
-     },
-     {
-      "n": "¡Casi! Vuelve mañana",
-      "c": 20,
-      "w": false
-     }
-    ]
-   }
+   ]
   }
  ],
  "cats": [
@@ -406,6 +492,133 @@
      "p": 4000,
      "img": "img/porcion-de-papas-a-la-francesa.jpg",
      "old": 0,
+     "soldout": false,
+     "hide": false
+    }
+   ]
+  },
+  {
+   "cat": "Bebidas",
+   "items": [
+    {
+     "n": "Postobón 1 litro",
+     "d": "Elige tu sabor",
+     "p": 5000,
+     "old": 0,
+     "img": "",
+     "soldout": false,
+     "hide": false,
+     "options": [
+      {
+       "id": "sabor",
+       "name": "Sabor",
+       "type": "single",
+       "required": true,
+       "min": 1,
+       "max": 1,
+       "choices": [
+        {
+         "n": "Manzana",
+         "extra": 0,
+         "soldout": false
+        },
+        {
+         "n": "Uva",
+         "extra": 0,
+         "soldout": false
+        },
+        {
+         "n": "Naranja",
+         "extra": 0,
+         "soldout": false
+        },
+        {
+         "n": "Piña",
+         "extra": 0,
+         "soldout": false
+        },
+        {
+         "n": "Colombiana",
+         "extra": 0,
+         "soldout": false
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "n": "Coca-Cola 1,5 litros",
+     "d": "",
+     "p": 7000,
+     "old": 0,
+     "img": "",
+     "soldout": false,
+     "hide": false,
+     "options": [
+      {
+       "id": "tipo",
+       "name": "Tipo",
+       "type": "single",
+       "required": true,
+       "min": 1,
+       "max": 1,
+       "choices": [
+        {
+         "n": "Original",
+         "extra": 0,
+         "soldout": false
+        },
+        {
+         "n": "Zero",
+         "extra": 0,
+         "soldout": false
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "n": "Jugo Hit 500 ml",
+     "d": "",
+     "p": 3500,
+     "old": 0,
+     "img": "",
+     "soldout": false,
+     "hide": false,
+     "options": [
+      {
+       "id": "sabor",
+       "name": "Sabor",
+       "type": "single",
+       "required": true,
+       "min": 1,
+       "max": 1,
+       "choices": [
+        {
+         "n": "Mango",
+         "extra": 0,
+         "soldout": false
+        },
+        {
+         "n": "Mora",
+         "extra": 0,
+         "soldout": false
+        },
+        {
+         "n": "Lulo",
+         "extra": 0,
+         "soldout": false
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "n": "Agua 600 ml",
+     "d": "",
+     "p": 2000,
+     "old": 0,
+     "img": "",
      "soldout": false,
      "hide": false
     }
